@@ -1,0 +1,11 @@
+project: savantenvs/openFrameworks
+target: fuzz_json_params
+duration: 1200
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_json_params
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_json_params/testsuite
